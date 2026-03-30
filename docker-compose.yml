@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: 2005
+      POSTGRES_DB: dev-burguer-db
+    ports:
+      - "5432:5432"
